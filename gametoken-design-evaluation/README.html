@@ -1,0 +1,2167 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+<!-- UAD: DON'T DO A GLOBAL SEARCH AND REPLACE WITH THE MONTH VALUES (i.e. Jan, Feb, Mar, etc.) IN THIS FILE -->
+<!--      And be sure to check "Match case" when you search                                                  -->
+<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+
+<html xmlns="http://www.w3.org/1999/xhtml" dir="ltr" lang="en">
+  <head>
+    <meta http-equiv="content-type" content="application/xhtml+xml; charset=windows-1252" />
+    <meta http-equiv="Content-Style-Type" content="text/css" />
+    <meta http-equiv="Content-Script-Type" content="text/javascript" />
+    <title>Oracle® Database Patch 38818049 - Windows Database Apr2026 Bundle Patch 19.31.0.0.260421</title>
+    <meta name="generator" content="DITA Open Toolkit version 1.8.5 (Mode = doc)" />
+    <meta name="date" content="2017-09-29T15:12:41Z" />
+    <meta name="robots" content="noarchive" />
+    <meta name="doctitle" content="Oracle Database Patch 38818049 - Windows Database Apr2026 Bundle Patch 19.31.0.0.260421" />
+    <meta name="relnum" content="Release 19.31.0.0.260421" />
+    <meta name="docid" content="null" />
+	<meta name="brand" content="DARB" />
+	<meta name="plugin" content="Infodev XHTML plugin release 17.2.1" />
+	
+    <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+    <!-- Styles begin here -->
+    <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+    <style>
+body, p, table, td, th, ol, ul, a, dl, dt, dd, blockquote, caption {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.25;
+  color: black;
+  background-color: white;
+  /* Fahrner Method. See Zeldman. Working with Web Standards. pp. 323-5. */
+  font-size: x-small;
+  /* j changed following */
+  voice-family: "\"}\"";
+  
+  voice-family: inherit;
+  font-size: small;
+}
+html > body {
+  font-size: small;
+}
+
+a {
+  text-decoration: underline;
+}
+
+a:link {
+  color: #630;
+  background-color: white;
+}
+
+a:visited {
+  color: #963;
+  background-color: white;
+}
+
+a:hover {
+  color: #f60;
+  background-color: white;
+}
+
+a:active {
+  color: #f60;
+  background-color: white;
+}
+
+a.glossary-link {
+  border-bottom: 1px dotted;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #369;
+  background-color: white;
+}
+
+h1 {
+  font-size: 1.6em;
+  font-weight: bold;
+  border: solid #cc9;
+  border-width: 0px 0px 1px 0px;
+  width: 100%;
+}
+
+h2 {
+  font-size: 1.3em;
+  font-weight: bold;
+}
+
+h3 {
+  font-size: 1.1em;
+  font-weight: bold;
+}
+
+h4 {
+  font-size: 1em;
+  font-weight: bold;
+}
+
+pre, code {
+  font-family: "Courier New", Courier, monospace;
+  font-size: 1em;
+}
+
+code {
+  color: #369;
+  background-color: white;
+}
+
+code *.code-comment {
+  color: black;
+  background-color: white;
+}
+
+a:link code {
+  color: #630;
+  background-color: white;
+}
+
+a:visited code {
+  color: #963;
+  background-color: white;
+}
+
+a:hover code {
+  color: #f60;
+  background-color: white;
+}
+
+a:active code {
+  color: #f60;
+  background-color: white;
+}
+
+caption {
+  text-align: center;
+  font-weight: bold;
+  width: auto;
+}
+
+dt {
+  font-weight: bold;
+}
+
+td {
+  vertical-align: top;
+}
+
+th {
+  font-weight: bold;
+  text-align: left;
+  vertical-align: bottom;
+  color: #369;
+  background-color: white;
+}
+
+ol ol {
+    list-style-type: lower-alpha;
+}
+
+ol ol ol {
+    list-style-type: lower-roman;
+}
+
+table.table-border {
+  border: 1px solid #cc9;
+}
+
+table.table-border td,
+table.table-border th {
+  padding: 2px 4px 2px 4px;
+  color: black;
+  background-color: white;
+  border: 1px solid #cc9;
+}
+
+table.table-border th.table-header-border-left,
+table.table-border th.table-header-border-middle,
+table.table-border th.table-header-border-right {
+  color: #369;
+  background-color: #cc9;
+}
+
+table.table-border th.table-header-border-left {
+  border-left: 1px solid #cc9;
+  border-right: 1px solid white;
+  color: black;
+  background-color: #cc9;
+}
+
+table.table-border th.table-header-border-middle {
+  border-left: 1px solid white;
+  border-right: 1px solid white;
+  color: black;
+  background-color: #cc9;
+}
+
+table.table-border th.table-header-border-right {
+  border-left: 1px solid white;
+  border-right: 1px solid #cc9;
+  color: black;
+  background-color: #cc9;
+}
+
+span.gui-object, span.gui-object-action {
+  font-weight: bold;
+}
+
+span.gui-object-title { }
+
+p.horizontal-rule {
+  width: 100%;
+  border: solid #cc9;
+  border-width: 0px 0px 1px 0px;
+  margin-bottom: 4ex;
+}
+
+p.booktitle {
+  font-weight: bold;
+  font-size: 125%;
+}
+
+div.zz-skip-header {
+  margin-bottom: 0px;
+  margin-top: -2px;
+  padding: 0px;
+  text-align: center;
+  line-height: 1px;
+}
+
+div.zz-skip-header a:link,
+div.zz-skip-header a:visited,
+div.zz-skip-header a:hover,
+div.zz-skip-header a:active {
+  color: white;
+  background-color: white;
+  text-decoration: none;
+  font-size: 0.2ex;
+  line-height: 1px;
+}
+
+td.zz-nav-header-cell {
+  text-align: left;
+  font-size: 0.95em;
+  width: 99%;
+  color: black;
+  background-color: white;
+  font-weight: normal;
+  vertical-align: top;
+  margin-top: 0ex;
+  padding-top: 0ex;
+}
+
+a.zz-nav-header-link {
+  font-size: 0.95em;
+}
+
+td.zz-nav-button-cell {
+  white-space: nowrap;
+  text-align: center;
+  width: 1%;
+  vertical-align: top;
+  padding-left: 4px;
+  padding-right: 4px;
+  margin-top: 0ex;
+  padding-top: 0ex;
+}
+
+a.zz-nav-button-link {
+  font-size: 0.9em;
+}
+
+div.zz-nav-footer-menu {
+  width: 100%;
+  text-align: center;
+  margin-top: 2ex;
+  margin-bottom: 4ex;
+}
+
+p.zz-legal-notice, a.zz-legal-notice-link {
+  font-size: 0.85em;
+  /* display: none; */  /* Uncomment to hide legal notice */
+}
+
+p.seghead {
+  font-weight: bold;
+  margin-left: -2pt;
+}
+
+/*************************************/
+/*  Begin DARB Formats          */
+/*************************************/
+
+h5, h6 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #369;
+  background-color: white;
+  font-size: 0.95em;
+  font-weight: bold;
+}
+
+h6 {
+  font-weight: normal;
+}
+
+td li p {
+  display: inline;
+}
+
+/* lose the h1 underscore */
+/*
+h1 {
+  border-width : 0px 0px 0px 0px;
+}
+*/
+
+/* Increase contrast between visited and unvisited links. */
+/*
+a:visited {
+  color: #a30;
+  background-color: white;
+}
+*/
+
+.bold, .codeinlinebold, .syntaxinlinebold, .term, .glossterm,
+.glossaryterm, .keyword, .msg, .msgexplankw, .msgactionkw, .notep1 {
+  font-weight: bold;
+}
+
+.italic, .codeinlineitalic, .syntaxinlineitalic, .variable {
+  font-style: italic;
+}
+
+.bolditalic, .codeinlineboldital, .syntaxinlineboldital,
+.titleinfigure, .titleinexample, .titleintable, .titleinequation {
+  font-weight: bold;
+  font-style: italic;
+}
+
+.bridgehead, .titleinrefsubsect, .subhead1, .subhead2, .subhead3 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #369;
+  background-color: white;
+  font-weight: bold;
+}
+
+.titleinrefsubsect, .subhead1 {
+  font-size: 1.1em;
+}
+
+.subhead2 {
+  font-size: 1.0em;
+}
+
+.subhead3 {
+  font-size: 0.95em;
+  display: inline;
+}
+
+.underline {
+  text-decoration: underline;
+}
+
+.superscript {
+  vertical-align: super;
+}
+
+.subscript {
+  vertical-align: sub;
+}
+
+.listofeft {
+  border: none;
+}
+
+.betadraft {
+  color: #f00;
+  background-color: white;
+}
+
+.betadraftsubtitle {
+  text-align: center;
+  font-weight: bold;
+  color: #f00;
+  background-color: white;
+}
+
+.comment {
+  color: #080;
+  background-color: white;
+  font-weight: bold;
+}
+
+.copyrightlogo {
+  text-align: center;
+  font-size: 0.85em;
+  border-style: none;
+}
+
+.tocsubheader {
+  list-style-type: none;
+}
+
+/*************************************/
+/*  End DARB Formats                 */
+/*************************************/
+
+ all {
+  * {
+    background-color: transparent;
+    line-height: 1.2;
+  }
+  body {
+    color: black;
+    background-color: white;
+  }
+/*
+  dd {
+    margin-bottom: 2ex;
+  }
+  dl:first-child {
+    margin-top: 2ex;
+  }
+*/
+}
+
+ print {
+  body, p, table, td, th, ol, ul, a, dl, dt, dd, blockquote, caption {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 11pt;
+  }
+
+  h1, h2, h3, h4, h5, h6, th, thead td {
+    font-family: Arial, Helvetica, serif;
+    color: black;
+    background-color: white;
+  }
+
+  div.zz-skip-header {
+    display: none;
+  }
+
+  code, a:link, a:visited, a:hover, a:active {
+    color: black;
+    background-color: white;
+    text-decoration: none;
+  }
+}
+</style><!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+    <!-- Styles end here -->
+    <!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+  </head>
+  
+  <body>
+    <div class="header"><a id="top" name="top"></a>
+      <div class="zz-skip-header"><a href="#BEGIN">Skip Headers"</a></div>
+      <a name="BEGIN" id="BEGIN"></a> </div>
+    <!-- class="header" -->
+    <div class="ind"><!-- End Header -->
+        <div class="letterstyle">
+        <h1 class="docinfo">Oracle® Database</h1>
+        <p class="booktitle">Patch 38818049 - Windows Database Apr2026 Bundle Patch 19.31.0.0.260421
+        </p>
+        <p class="invpartnumber"></p>
+        <p class="date"> </p>  
+
+        <p>This document includes the following sections:</p>
+        <ul>			  
+          <li>
+            <p><a href="#CHDFIJIE">Section 1, "Patch Information"</a></p>
+          </li>
+          <li>
+            <p><a href="#BABDIEDD">Section 2, "Prerequisites"</a></p>
+          </li>
+          <li>
+            <p><a href="#CHDCBBFE">Section 3, "Installation"</a></p>
+          </li>
+          <li>
+            <p><a href="#BABEHDHB">Section 4, "Deinstallation"</a></p>
+          </li>
+          <li>
+            <p><a href="#BGBGADGB">Section 5, "Known Issues"</a></p>
+          </li>
+          <li>
+            <p><a href="#CHDDJHFI">Section 6, "References"</a></p>
+          </li>
+          <li>
+            <p><a href="#BABCGCAB">Section 7, "Bugs Fixed by This Patch"</a></p>
+          </li>
+          <li>
+            <p><a href="#BABDDGEI">Section 8, "Documentation Accessibility"</a></p>
+          </li>
+        </ul>
+        <a id="CHDFIJIE" name="CHDFIJIE"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+          <h2 class="sect1"><span class="secnum">1</span> Patch Information</h2>
+		  
+          <p>Windows Database Bundle Patches are cumulative. That is, the
+            content of all previous database bundles is included in the latest
+            Database Bundle Patch.</p>
+			
+          <p>To install the Windows Database Bundle Patch 19.31.0.0.260421
+            patch, the Oracle home must have the 19.3 database installed. </p>
+			
+          <p>This patch is Oracle RAC Rolling Installable.</p>
+		  
+          <p>This patch is Database Vault installable. Review My Oracle Support
+            Document <a href="https://support.oracle.com/support/?documentId=KB653211">KB653211</a> 
+            <font style="font-style: italic;">
+		  Primary Note For Oracle Database Vault </font>for details on how to apply this patch to a Database Vault
+            environment.</p>
+			
+          <p>This patch is Data Guard Standby-First Installable. See My Oracle
+            Support Document <a href="https://support.oracle.com/support/?documentId=KB137118">KB137118</a>
+            <span class="italic">Oracle Patch Assurance - Data Guard
+              Standby-First Patch Apply</span> for details on how to remove risk
+            and reduce downtime when applying this patch.</p>
+
+<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+<!-- UAD: "Oct2023" is correct in the next para                                                              -->
+<!--+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-->
+			
+		  <p>Beginning with 19.21 Oct2023, the <code class="codeph">UTL_URI.ESCAPE</code> function is now compliant with RFC 3896 and will 
+			treat "#" as a reserved character. See My Oracle Support Document 
+			<a href="https://support.oracle.com/support/?documentId=PALRT1208">PALRT1208</a> 
+			for more details.</p>
+			
+          <p>For the latest Bundle Patch with security fixes that should be used on client-only installations, see 
+		  the "Oracle Database Client" row for your Database version in the "Oracle Database" section of the most recent 
+		  Critical Patch Update (CPU) Program Patch Availability Document (PAD).
+          </p>
+		  
+          <p>This patch has the following system requirement:</p>
+		  
+          <ul>
+            <li>
+              <p>System Architecture: Processor: AMD64 and Intel Extended memory
+                (EM64T)</p>
+            </li>
+          </ul>
+		  
+          <p>This patch is applicable for all certified Microsoft Windows operating systems 
+		  with Oracle Database 19c. Check the certification information available in the Certification 
+		  tab at <a href="https://support.oracle.com">My Oracle Support</a>.</p>
+	  <p>Before updating to the April 2026 Windows x64/NT 19.31 patch, rollback or uninstall the January 2026 JDK Windows x64/NT patch to avoid a patch conflict.</p>
+		  
+        </div>
+		
+        <!-- class="sect1" --> <a id="BABDIEDD" name="BABDIEDD"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+          <h2 class="sect1"><span class="secnum">2</span> Prerequisites</h2>
+		  
+          <p>This section includes the following sections:</p>
+          <ul>
+            <li>
+              <p><a href="#CBBFABAA">Section 2.1, "OPatch Utility"</a></p>
+            </li>
+            <li><p><a href="#CBBFABAB">Section 2.2, "Interim Patch conflict
+                Detection and Resolution"</a></p></li>
+          </ul>
+		  
+          <div class="sect2">
+		 <a name="CBBFABAA" id="CBBFABAA"></a>
+          <h3 id="null-CBBFABAA" class="sect2"><span class="enumeration_section">2.1 </span>OPatch Utility</h3>
+			  
+            <p>You must use the OPatch utility version 12.2.0.1.49 or later to
+              apply this patch. Oracle recommends that you use the latest
+              released OPatch version for 19c, which is available for download
+              from My Oracle Support patch <a href="http://updates.oracle.com/ARULink/PatchDetails/process_form?patch_num=6880880">6880880</a>
+              by selecting "OPatch for DB 19.0.0.0.0" from the Select a Release dropdown.</p>
+			  
+            <p>For information about OPatch documentation, including any known
+              issues, see My Oracle Support Document 
+			  <a href="https://support.oracle.com/support/?documentId=KB133615">KB133615</a>
+              <span class="italic">Primary Note For OPatch</span>.<br />
+            </p>
+
+		 <a name="CBBFABAB" id="CBBFABAB"></a>
+          <h3 id="null-CBBFABAB" class="sect2"><span class="enumeration_section">2.2 </span>Interim Patch Conflict Detection and Resolution</h3>
+		  
+            <p>The fastest and easiest way to determine whether you have interim
+              patches in the Oracle home that conflict with Database Release
+              Update 19.31.0.0.260421, and to get the necessary conflict
+              resolution patches, is to use the 
+			  <span class="bold" style="font-weight: bold;">Patch Recommendations</span> and 
+			  <span class="bold" style="font-weight: bold;">Patch Plans</span><span> features 
+              on the 
+			  <span class="bold" style="font-weight: bold;">Patches &amp; Updates</span> tab in My Oracle Support.</p>			
+            <p>However, if you are not using My Oracle Support Patch Plans, then the My Oracle
+              Support Conflict Checker tool enables you to upload an OPatch
+              inventory and check the patches that you want to apply to your
+              environment for conflicts.</p>
+			  
+            <p>If no conflicts are found, then you can download the patches. If conflicts
+              are found, then the tool finds an existing resolution to download. If
+              no resolution is found, it automatically requests a
+              resolution, which you can monitor in the 
+			  <span class="bold" style="font-weight: bold;">Plans and Patch Requests</span> region
+              of the <span class="bold" style="font-weight: bold;">Patches &amp; Updates</span> tab.</p>
+			  
+            <p>For more information, see Knowledge Document 
+			<a href="https://support.oracle.com/support/?documentId=KB135057">KB135057</a> 
+			  <span class="italic" style="font-style: italic;">How to Use the My
+                Oracle Support Conflict Checker Tool for Patches Installed with OPatch</span>.</p>
+				
+            <p>Or, use the following steps to manually discover conflicts and
+              resolutions:</p>
+			  
+            <ol>
+              <li>
+                <p>Determine whether any currently installed interim patches conflict with
+                  the patch being installed using the following commands:
+                </p>
+				<code>
+				unzip p38818049_190000_MSWIN-x86-64.zip<br />
+				cd 38818049<br />
+				opatch prereq CheckConflictAgainstOHWithDetail -ph ./</code>
+				</li>
+				
+              <li>
+                <p>The
+                  report indicates the patches that conflict and the patches
+                  that are a superset.</p>
+              </li>
+			  
+              <li>
+                <p>Use My Oracle Support Document 
+				<a href="https://support.oracle.com/support/?documentId=KB145571">KB145571</a>
+				<span class="italic" style="font-style: italic;">Database Patch Conflict Resolution</span> to determine, for
+                  each conflicting patch, whether a conflict resolution patch is
+                  already available, and if you need to request a new conflict
+                  resolution patch or if the conflict may be ignored.</p>
+              </li>
+			  
+              <li>
+                <p>When all the interim patches that you have requested are available
+                  at My Oracle Support, proceed with 
+				  <a href="#BHAGIFCG">Section 3.2, "Patch Installation Instructions"</a>.</p>
+              </li>
+            </ol>
+			
+          </div>
+          <!-- class="sect2" --></div>
+        <!-- class="sect1" --> <a id="CHDCBBFE" name="CHDCBBFE"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+		
+          <h2 class="sect1"><span class="secnum">3</span> Installation</h2>
+		  
+          <p>These instructions are for all Oracle Database installations. This
+            section includes the following topics:</p>
+			
+          <ul>
+            <li>
+              <p><a href="#BABGEFDD">Section 3.1, "Patch Pre-Installation Instructions"</a></p>
+            </li>
+            <li>
+              <p><a href="#BHAGIFCG">Section 3.2, "Patch Installation Instructions"</a></p>
+            </li>
+            <li>
+              <p><a href="#CHDICDDB">Section 3.3, "Patch Post-Installation Instructions"</a></p>
+            </li>
+            <li>
+              <p><a href="#BGBIEHIB">Section 3.4, "Patch Post-Installation Instructions for Databases
+                  Created or Upgraded after Installation of This Patch in the Oracle Home"</a></p>
+            </li>
+          </ul>
+		  
+          <a id="BABGEFDD" name="BABGEFDD"></a>
+          <div class="sect2"><!-- infolevel="all" infotype="General" -->
+		  
+            <h3 class="sect2"><span class="secnum">3.1</span> Patch Pre-Installation Instructions</h3>
+			
+            <p>Before you install Windows Database Bundle Patch 19.31.0.0.260421, perform the following actions to check the
+              environment:</p>
+			  
+            <div class="sect3">
+              <ol>
+                <li>
+                  <p>Ensure that <code>%ORACLE_HOME%\perl\bin</code> appears in your <code>PATH</code>
+                    setting. If not, then process the following command:</p>
+                    <p>
+                    <code>set PATH=%ORACLE_HOME%\perl\bin;%PATH%</code> </p>					
+                </li>
+				
+                <li>
+				<p>Ensure that the <code>PERL5LIB</code> environment variable is unset in the environment:</p>
+                  <p>
+                  <code>set PERL5LIB= &lt;Press Enter&gt;</code></p>
+                </li>
+				
+                <li>
+				<p>If Opatch reports conflicts with an earlier version of an OJVM Bundle Patch, then perform a
+                  rollback of the OJVM patch before running the following steps. An upgraded version of the OJVM 
+				  patch can be downloaded and reapplied to the <code>ORACLE_HOME</code>.</p>
+				</li>
+		<li>
+				<p>Before updating to the April 2026 Windows x64/NT 19.31 patch, rollback or uninstall the January 2026 JDK Windows x64/NT patch to avoid a patch conflict.</p>
+				</li>
+              </ol>
+            </div>
+
+            <!-- class="sect3" --><span class="secnum"></span>
+            <!-- class="sect3" --></div>
+          <!-- class="sect2" --> <a id="BHAGIFCG" name="BHAGIFCG"></a>
+          <div class="sect2"><!-- infolevel="all" infotype="General" -->
+            <h3 class="sect2"><span class="secnum">3.2</span> Patch Installation Instructions</h3>
+			
+            <p>Follow these steps for the patch installation:</p>
+            <ol>
+              <li>
+                <p>If you are using a Data Guard Physical Standby database, then you
+                  must install this patch on both the primary database and the
+                  physical standby database, as described in My Oracle Support
+                  Document <a href="https://support.oracle.com/support/?documentId=KB142771">KB142771</a> 
+				  <font style="font-style: italic;">How do you apply a Patchset, PSU or CPU in a 
+				  Data Guard Physical Standby configuration</font>.</p>
+              </li>
+              <li>
+                <p>If this is an Oracle RAC environment, then install this patch
+                  using the OPatch rolling (no downtime) installation method
+                  because this patch is rolling Oracle RAC installable. Refer to
+                  My Oracle Support Document <a href="https://support.oracle.com/support/?documentId=KB139091">KB139091</a>
+                  <span class="italic">Rolling Patch - OPatch Support for RAC</span>.</p>
+              </li>
+              <li>
+                <p>If this is not an Oracle RAC environment, then shut down all
+                  instances and listeners associated with the Oracle home that
+                  you are updating. For more information, see <span class="italic">Oracle
+                    Database Administrator's Guide</span>.</p>
+              </li>
+              <li>
+                <p>If there are errors, then refer to <a href="#BGBGADGB">Section 5, "Known Issues"</a>.</p>
+              </li>
+            </ol>
+			
+            <h4>3.2.1 Patch Installation Instructions for a Single Instance Database Environment</h4>
+			  
+            <ol>
+              <li>
+			  <p>Shut down all instances and listeners associated with the
+                Oracle home that is to be updated, including any Oracle executables running as Windows Services.
+                For more information, see <span class="italic">Oracle Database
+                  Administrator's Guide</span>.</p>
+              </li>
+			  
+              <li>
+			  <p>Explicitly stop the Distributed Transaction Coordinator service (which is
+                  not an Oracle service) if it is running with this command:</p>
+				  <p>
+                <code>net stop msdtc</code></p>
+              </li>
+              <li>
+                <p>Set the <code>ORACLE_HOME </code>environment
+                  variable to point to your Oracle home, go to the directory
+                  where the patch is located, and then run the OPatch utility by
+                  entering the following commands:
+                </p>
+				<p>
+                <code>unzip p38818049_190000_MSWIN-x86-64.zip<br />
+                cd 38818049<br />
+                opatch apply</code>
+				</p>
+              </li>
+              <li>
+                <p>If there are errors, then refer to <a href="#BGBGADGB">Section 5, "Known Issues"</a>.
+                </p>
+              </li>
+            </ol>
+			
+            <h4>3.2.2 Patch Installation Instructions for an Oracle RAC Environment – Rolling Upgrade</h4>
+			
+            <p>The following procedure describes how to apply the patch to your
+              Oracle RAC environment in a rolling manner. The rolling upgrade
+              allows one node to be upgraded while the other nodes are running.
+              This requires no downtime because only one node is patched at a
+              time. Other nodes can be up and running during upgrade on the
+              local node.</p>
+              <p>
+              You should have administrative access to run the following procedure. This procedure assumes the following settings: </p>
+			  <p>
+              <code>GI_HOME = c:\app\grid\19.0\grid_1<br />
+              RDBMS_HOME = c:\app\product\19.0\dbhome_1</code>
+			  </p>
+
+            <p><b>NOTE: Follow these steps on each node in the cluster,
+                one node at a time. Do not patch more than one node
+                at a time.</b>
+            </p>
+			
+            <ol start="1">
+              <li><p><b>Grid home:</b> Set 
+                    <code>ORACLE_HOME</code> to point to the Oracle Grid Infrastructure home:</p>
+                <p> <code>set ORACLE_HOME=c:\app\grid\19.0\grid_1</code> </p>
+              </li>
+              <li>
+			  <p>Stop the Oracle Cluster Registry (OCR) related resources,
+                Oracle High Availability Services daemon (OHASD), all Oracle
+                services, and unlock the Grid home on the local node.</p>
+                <p>
+                To shutdown the stack and unlock the GI_HOME on the local node,
+                run one of the following commands:</p>
+                <ul>
+                  <li>
+				  <p>If this is not an Oracle Restart home, then run this command:</p>
+                  <p><code>%ORACLE_HOME%\crs\install\rootcrs.bat -prepatch</code> </p>
+                  </li>
+                  <li>
+				  <p>If this is an Oracle Restart home, then run this command:</p>
+                  <p><code>%ORACLE_HOME%\crs\install\roothas.bat -prepatch</code></p>
+                  </li>
+                </ul>
+              </li>
+              <li>
+			  <p>Verify that there are no resources running on the node to be patched by running the
+                  following command from another node on which Oracle Grid Infrastructure is running:</p>
+			  <p>
+                <code>crsctl stat res -t -init</code></p>
+				</li>
+              <li>
+			  <p>Use the Computer Management Services GUI (services.msc) to
+                ensure that all Oracle services are stopped on that node by
+                running this command:</p>
+				<p>
+                 <code>net start | findstr /i ora</code>
+                </p>
+				<p>
+                If any service is found running, then use the Computer
+                Management Services GUI or the <code>net stop</code> command to stop them.
+                For example:</p>
+				<p>
+                <code>net stop OracleRemExecService</code>
+                </p>
+              </li>
+              <li>
+			  <p>Stop the OraFenceService by running this command:</p>
+			  <p>
+                <code>net stop OraFenceService</code>
+				</p>
+              </li>
+              <li>
+			  <p>Go to the directory from where you downloaded the patch, unzip
+                it, and then run the OPatch utility by entering the following
+                commands:</p>
+              <p><code>unzip p38818049_190000_MSWIN-x86-64.zip<br />
+                 cd 38818049 <br />
+                 opatch apply -local</code></p>
+              </li>
+              <li>
+			  <p>Update the Oracle Fence driver by running the following commands:</p>
+              <p><code>crssetup.exe deinstallfence<br />
+                 crssetup.exe installfence</code> </p>
+              </li>
+              <li>
+			  <p>Start the OraFenceService by running this command:</p>
+              <p><code>net start OraFenceService</code></p>
+              </li>
+              <li>
+			  <p>Restart the stack on the local node by running one of the following commands:</p>
+                <ul>
+                  <li>
+				  <p>If this is not an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\rootcrs.bat -postpatch</code> </p>
+                  </li>
+                  <li>
+				  <p>If this is an Oracle Restart home, then run this command:</p>
+                  <p><code>%ORACLE_HOME%\crs\install\roothas.bat -postpatch</code></p>
+                  </li>
+                </ul>
+              </li>
+              <li><b>
+			  <p>Oracle home: </b>Set <code>ORACLE_HOME</code> to point to the Oracle home running this command:
+              </p>
+			  <p>
+              <code>set ORACLE_HOME=c:\app\product\19.0\dbhome_1</code>
+              </p>
+              </li>			  
+              <li>
+			  <p>Stop the database instance running on the local node by running these commands:</p>
+			  <p><code>%ORACLE_HOME%\bin\srvctl stop instance -d dbname -i &lt;<i>instance_name</i>&gt;<br />
+                 net stop OracleService%ORACLE_SID%</code>
+              </p>
+              </li>
+              <li>
+			  <p>Go to the directory where you downloaded and unzipped the patch and then run the OPatch utility by entering the following commands:</p>
+			  <p>
+				<code>cd 38818049<br />
+				opatch apply -local</code></p>
+			  </li>
+              <li>
+			  <p>Start the database instance running on the local node by running this command:</p>
+              <p><code>%ORACLE_HOME%\bin\srvctl start instance -d dbname -i &lt;<i>instance_name</i>&gt;</code></p>
+			  </li>
+              <li>
+			  <p>If there are errors, then refer to <a href="#BGBGADGB">Section 5, "Known Issues</a>".</p>
+              </li>
+            </ol>
+			
+            <h4><a name="3.2.3_Patch_installation_instructions_"></a>3.2.3 Patch
+              Installation Instructions for an Oracle RAC Environment – Non-Rolling Upgrade
+            </h4>
+			
+			<p>
+            The following procedure describes how to apply the patch to your Oracle RAC
+            environment in a non-rolling manner. This procedure allows all nodes
+            to be upgraded simultaneously.</p>
+			<p>
+            The non-rolling upgrade requires complete downtime. The entire
+            cluster should be down for this procedure. </p>
+            <p>
+			You should have administrative access to run the following procedure. This procedure assumes the following settings: </p>
+			<p>
+              <code>GI_HOME = c:\app\grid\19.0\grid_1<br />
+              RDBMS_HOME = c:\app\product\19.0\dbhome_1</code></p>
+			  <p>
+              <b>NOTE: Each of the steps listed in this procedure can be processed on each node simultaneously.</b>
+              </p>
+			  
+            <ol start="1">
+              <li>
+			  <p>Run the following command on each node in the cluster:</p>
+              <p>
+				<code>crsctl stop crs</code></p>
+			  </li>
+              <li>
+			  <p>Repeat steps 3 to 13 on each node in the cluster. </p>
+              </li>
+              <li>
+			  <p><b>Grid home: </b>Set <code>ORACLE_HOME</code> to point to the Oracle Grid Infrastructure home:</p>
+              <p>
+			  <code>set ORACLE_HOME=c:\app\grid\19.0\grid_1</code></p>
+              </li>
+              <li>
+              <p>Unlock the Grid home by running one of the following commands:</p>
+				  <ul>
+				  <li>
+                  <p>If this is not an Oracle Restart home, then run this command:</p>
+				  <p>
+				  <code>%ORACLE_HOME%\crs\install\rootcrs.bat -prepatch -nonrolling</code></p>
+				  </li>
+                <li>
+				<p>If this is an Oracle Restart home, then run this command:</p>
+                <p><code>%ORACLE_HOME%\crs\install\roothas.bat -prepatch -nonrolling</code></p>
+				</li>
+                </ul>
+              </li>
+              <li>
+			  <p>Use the Computer Management Services GUI (services.msc) to
+                ensure that all Oracle services are stopped on that node by running this command:</p>
+                <p>
+				<code>net start | findstr /i ora</code></p>
+				<p>
+                If any service is found running, then use the Computer
+                Management Services GUI or the <code>net stop</code> command to stop them.
+                For example:</p>
+				<p>
+				<code>net stop OracleRemExecService</code>
+                </p>
+              </li>
+              <li>
+			  <p>Stop the OraFenceService by running this command:</p>
+                <p>
+                <code>net stop OraFenceService</code>
+                </p>
+              </li>
+              <li>
+                <p>Go to the directory where you downloaded the patch, unzip it, 
+                  and then run the OPatch utility by entering the following
+                  commands:</p>
+				  <p>
+                <code>unzip 38818049_190000_MSWIN-x86-64.zip<br />
+                cd 38818049<br />
+                opatch apply -local</code>
+                 </p>
+              </li>
+              <li>
+			  <p>Update the Oracle Fence driver by running the following commands:</p>
+              <p>
+                <code>crssetup.exe deinstallfence<br />
+                crssetup.exe installfence</code>
+				</p>
+				</li>
+              <li>
+			  <p>Start the OraFenceService by running this command:</p>
+                <p>
+                <code>net start OraFenceService</code></p>
+				</li>
+              <li>
+			  <p>Restart the stack on the local node by running one of the following commands:</p>
+				  <ul>
+				  <li>
+                  <p>If this is not an Oracle Restart home, then run this command:</p>
+				  <p>
+				  <code>%ORACLE_HOME%\crs\install\rootcrs.bat -postpatch -nonrolling</code></p>
+				  </li>
+                <li>
+				<p>If this is an Oracle Restart home, then run this command:</p>
+				<p>
+                <code>%ORACLE_HOME%\crs\install\roothas.bat -postpatch -nonrolling</code></p>
+                </li>
+                </ul>
+			</li>
+              <li>
+			  <p><b>Oracle home: </b>Set <code>ORACLE_HOME</code> to point to the Oracle home using this command:</p>
+               <p>
+                <code>set ORACLE_HOME=c:\app\product\19.0\dbhome_1</code></p>
+				</li>
+				<li>
+				<p>Stop the database instance running on the local node by running these commands: </p>
+                <p>
+				<code>%ORACLE_HOME%\bin\srvctl stop instance -d dbname -i &lt;<i>instance_name</i>&gt;<br />
+				net stop OracleService%ORACLE_SID%</code></p>
+              </li>
+              <li>
+			  <p>Go to the directory where you downloaded and unzipped the patch and then run the OPatch utility by 
+			  entering the following commands:</p>
+              <p>
+                <code>cd 38818049<br />
+                opatch apply -local</code></p>
+                </li>
+              <li>
+			  <p>Start the database when all nodes have been patched by running this command: </p>
+               <p>
+                <code>%ORACLE_HOME%\bin\srvctl start database -d dbname</code></p>
+				<p><b>NOTE: Run this
+                  step only after all nodes have been patched, this step can be run on any node.</b></p>
+              </li>
+              <li>
+                <p>If there are errors, then refer to <a href="#BGBGADGB">Section 5, "Known Issues"</a>.</p>
+              </li>
+            </ol>
+
+            <h4>3.2.4 Oracle Data Access Components (ODAC) Patching Instructions</h4>
+            <p><b>NOTE: These instructions direct how to patch Oracle Data Access Components (ODAC) components.
+              Oracle Instant Client is not patchable on Windows.</b></p>
+			  <ol>
+			  <li>
+              <p>
+			  Install the Oracle Database Client using Oracle Universal
+              Installer that matches the major version for the ODAC XCopy
+              version that you have installed. Install the ODAC
+              components that you want to patch.</p>
+			  <p>
+              For example, if the XCopy download that needs to be patched is
+              version 19.x, then the Oracle Database Client that should be
+              installed is 19.x. This step provides a way for the OPatch to be
+              applied so that the new binaries can be made available.</p>
+              </li>
+			  <li>
+              <p>
+			  Patch this newly installed Oracle home using OPatch. This 
+              allows the patched binaries to be installed.</p></li>
+              <li>
+              <p>
+			  Copy over the ODAC DLLs from the OPatch installation to the
+              ODAC XCopy staging location, which should already exist, from the
+              time XCopy products were installed.  If this staging area does not
+              exist anymore, then unzip the ODAC XCopy install into a staging
+              directory to create this staging area.</p>
+			  <p>
+              This example shows how to do this for release 12.1. It can be
+              modified for use with other Oracle versions.</p>
+			  <p>
+              <code> XS =&gt; XCopy Staging Directory<br />
+PH =&gt; Patched Oracle Client Home Directory<br />
+                  <br />
+SET XS=C:\Soft\ODAC121021Xcopy_x64<br />
+SET PH=C:\app\client\Administrator\product\12.1.0\client_1<br />
+                  <br />
+xcopy /E /Y %PH%\odp.net\bin\4 %XS%\odp.net4\odp.net\bin\4<br />
+xcopy /E /Y %PH%\ODP.NET\managed %XS%\odp.net4\odp.net\managed<br />
+xcopy /E /Y %PH%\odp.net\bin\2.x %XS%\odp.net20\odp.net\bin\2.x<br />
+xcopy /E /Y %PH%\bin\oraops12.dll %XS%\odp.net4\bin\oraops12.dll<br />
+xcopy /E /Y %PH%\ASP.NET\bin\2.x %XS%\asp.net\asp.net\bin\2.x<br />
+xcopy /E /Y %PH%\ASP.NET\bin\4 %XS%\asp.net4\asp.net\bin\4<br />
+xcopy /E /Y %PH%\bin\oramts*.dll %XS%\oramts\bin<br />
+xcopy /E /Y %PH%\bin\omts* %XS%\oramts\bin<br />
+xcopy /E /Y %PH%\bin\OraOLEDB* %XS%\oledb\bin<br />
+                </code></p>
+              </li>
+			  <li>
+              <p>Run <code>install.bat</code> from the ODAC XCopy scripts to install and 
+              configure the patched versions of the product.</p>
+			  </li>
+			</ol>
+
+            <h4>3.2.5 Oracle .NET Assembly Setup Instructions</h4>
+			
+            <p>If you are patching Oracle .NET assemblies and existing versions
+              reside in the Global Assembly Cache (GAC), then you must remove
+              them from the GAC prior to using OPatch. Oracle does not add 
+              patched .NET assemblies to the GAC by default. If you require
+              global assembly caching, then add the patched .NET assemblies to the GAC after OPatch completes. The Oracle 
+              .NET assemblies include the following:</p>
+			  
+            <p>      <code>Oracle.ManagedDataAccess.dll</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- for .NET 4<br />
+                     <code>Oracle.DataAccess.dll</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- for .NET 2 and .NET 4<br />
+                     <code>Oracle.Web.dll</code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; - for .NET 2 and .NET 4<br />
+                     <code>Oracle.Database.Extensions.dll</code> - for .NET 2 and .NET 4
+              </p>
+			  <p>
+              You can add and remove these assemblies to or from the GAC by
+              following these steps:</p>
+              <ol>
+			  <li>
+              <p>Open a command prompt. (Open using <code>run as administrator</code>).</p>
+			  </li>
+              <li>
+			  <p>Navigate to the directory that contains the assembly that you want
+              to add to the GAC. For example, the ODP.NET Unmanaged Driver for .NET 4 is located
+              in this directory:</p>
+			  <p>
+              <code>%ORACLE_HOME%\ODP.NET\bin\4</code></p>
+			  </li>
+              <li>
+			  <p>Process the following to remove the existing assembly from the GAC:</p>
+              <p>
+              <code>oraprovcfg.exe /action:ungac /providerpath:&lt;assembly DLL&gt;</code></p>
+              <p>
+              The following is an example of removing an unmanaged ODP.NET from the GAC:</p>
+              <p>
+              <code>oraprovcfg.exe /action:ungac /providerpath:Oracle.DataAccess.dll</code></p>
+			  </li>
+              <li>
+			  <p>Process the following to add the new patched assembly to the GAC:</p>
+			  <p>
+              <code>oraprovcfg.exe /action:gac /providerpath:&lt;assembly DLL&gt;</code></p>
+              <p>
+              The following is an example of adding an unmanaged ODP.NET to the GAC:</p>
+              <p>
+              <code>oraprovcfg.exe /action:gac /providerpath:Oracle.DataAccess.dll</code></p>
+			  </li>
+            </ol>
+			
+            <h4>3.2.6 ODP.NET DispConTypeOnConClose Configuration Parameter</h4>
+			<p>
+            Here are examples on how to configure the new
+            <code>DispConTypeOnConClose</code> configuration parameter. This configuration parameter can be set either in
+            <code>app/web.config</code> or in the registry. For example:</p>
+			
+			<ul>
+            <li>
+			<p>App/Web.Config</p>
+              <code>
+            &lt;?xml version="1.0" encoding="utf-8" ?&gt;<br />
+            &lt;configuration&gt;<br />
+             &lt;oracle.unmanageddataaccess.client&gt;<br />
+               &lt;version number="*"&gt;<br />
+                 &lt;settings&gt;                                <br />
+                   &lt;setting name="DispConTypeOnConClose" value="false"/&gt;<br />
+                 &lt;/settings&gt;<br />
+               &lt;/version&gt;<br />
+             &lt;/oracle.unmanageddataaccess.client&gt;  <br />
+            &lt;/configuration&gt;<br /></code>
+            </li>
+            <li>
+			<p>Registry</p>
+			<p>Create a new string key called <code>DispConTypeOnConClose</code> in 
+			<code">HKEY_LOCAL_MACHINE\SOFTWARE\ORACLE\ODP.NET\&lt;ODP version&gt;</code> 
+			and set it to <code>0</code>.</p></li>
+		</ul>
+
+          <!-- class="sect2" --> <a id="CHDICDDB" name="CHDICDDB"></a>
+          <div class="sect2"><!-- infolevel="all" infotype="General" -->
+            <h3 class="sect2"><span class="secnum">3.3</span> Patch Post-Installation Instructions</h3>
+			
+            <p>After installing the patch, load modified SQL files into the database, as explained in 
+			<a href="#CEGBIEDI">Section 3.3.1, "Load Modified SQL Files into the Database"</a>.</p>
+
+            <!-- class="sect3" --> <a id="CEGBIEDI" name="CEGBIEDI"></a>
+            <div class="sect3">
+              <h4 class="sect3"><span class="secnum">3.3.1</span> Load Modified SQL Files into the Database</h4>
+			  
+              <p>The following steps load modified SQL files into the database.
+                For an Oracle RAC environment, perform these steps on <span class="italic">only one node</span>.</p>
+				
+              <p>Datapatch is run to complete the post-install SQL deployment
+                for the patch being installed. For further details about
+                Datapatch, including known issues and workarounds to common
+                problems, see <span class="italic">Datapatch: Database 12c or later 
+                  Post Patch SQL Automation</span> 
+				  (Doc ID <a href="https://support.oracle.com/support/?documentId=KB148594">KB148594</a>).</p>
+              <ol>
+                <li>
+                  <p>For each separate database running on the same shared
+                    Oracle home being patched, run the Datapatch
+                    utility as described in <a href="#BABEBFHJ">Table 1</a>.</p>
+					
+<div class="tblformal" id="GUID-BD871B87-445F-4368-9FE0-989C9ACA0E03__BABCDAGJ">
+<p class="titleintable">Table 1 Steps to Run the datapatch Utility for Non-CDB or Non-PDB Database Versus 
+Multitenant (CDB/PDB) Database</p>
+
+<table cellpadding="4" cellspacing="0" class="Formal" title="Steps to Run the datapatch Utility for 
+Non-CDB or Non-PDB Database Versus Multitenant (CDB/PDB) Database" summary="Steps to run datapatch 
+script for Non-CDB or Non-PDB Database versus multitenant (CDB/PDB)." width="90%" frame="hsides" border="1" rules="rows">
+<thead><tr align="left" valign="top"><th align="left" valign="bottom" width="9%" id="d1051e50">Steps</th>
+<th align="left" valign="bottom" width="20%" id="d1051e53">Non-CDB or Non-PDB Database</th>
+<th align="left" valign="bottom" width="9%" id="d1051e56">Steps</th>
+<th align="left" valign="bottom" width="40%" id="d1051e59">Multitenant (CDB/PDB) Database</th>
+</tr>
+</thead>
+<tbody>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e64" headers="d1051e50 ">
+<p>1</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e64 d1051e53 "><p><code class="codeph">sqlplus /nolog</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e64 d1051e56 ">
+<p>1</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e64 d1051e59 "><p><code class="codeph">sqlplus /nolog</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e79" headers="d1051e50 ">
+<p>2</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e79 d1051e53 "><p><code class="codeph">SQL&gt; Connect / as sysdba</code></p>
+</td>
+<td align="left" valign="top" width="9" headers="d1051e79 d1051e56 ">
+<p>2</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e79 d1051e59 "><p><code class="codeph">SQL&gt; Connect / as sysdba</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e94" headers="d1051e50 ">
+<p>3</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e94 d1051e53 ">
+<p><code class="codeph">SQL&gt; startup</code> 
+</p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e94 d1051e56 ">
+<p>3</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e94 d1051e59 "><p>
+<code class="codeph">SQL&gt; startup</code>
+</p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e118" headers="d1051e50 ">
+<p>4</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e118 d1051e53 "><p>
+<code class="codeph">SQL&gt; quit</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e118 d1051e56 ">
+<p>4</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e118 d1051e59 "><p>
+<code class="codeph">SQL&gt; alter pluggable database all</code> <code class="codeph">open</code>
+<code class="codeph">;</code><a id="sthref3" name="sthref3" href="#sthref3"
+
+                                onclick="footdisplay(1,&quot;It is recommended that the post-installation step be run on all pluggable 
+								databases. However, the command, \u003ccode dir=\&quot;ltr\&quot;\u003eSQL\u003e ALTER 
+								PLUGGABLE DATABASE\u003c/code\u003e \u003ccode 
+								dir=\&quot;ltr\&quot;\u003e\u003cspan 
+								class=\&quot;codeinlineitalic\&quot;\u003epdb_name\u003c/span\u003e\u003c/code\u003e 
+								\u003ccode dir=\&quot;ltr\&quot;\u003eOPEN\u003c/code\u003e, could be substituted to only 
+								open certain PDBs in the single or multitenant database. Doing so results in the post-
+								installation step only being run on the CDB and opened PDB's. To update a pluggable database 
+								at a later date (skipped or newly plugged in), open the database using the \u003ccode 
+                                dir=\&quot;ltr\&quot;\u003eALTER PLUGGABLE DATABASE\u003c/code\u003e command mentioned 
+								previously and rerun the Datapatch utility. See My Oracle Support Document \u003ca 
+								target=\&quot;toc\&quot; 
+								href=\&quot;https://support.oracle.com/support/?documentId=KB150931\&quot;\u003eKB150931\u003c/a\u003
+								\u003cspan class=\&quot;italic\&quot;\u003eMultitenant Unplug/Plug Best Practices\u003c/span\u003e 
+								for more information about the procedure for unplugging or plugging with different patch 
+								releases (in both directions).&quot;)"><sup class="tablefootnote">Foot 1 </sup></a></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e162" headers="d1051e50 ">
+<p>5</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e162 d1051e53 "><p>
+<code class="codeph">cd %ORACLE_HOME%\OPatch</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e162 d1051e56 ">
+<p>5</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e162 d1051e59 "><p>
+<code class="codeph">SQL&gt; quit</code></p>
+</td>
+</tr>
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e177" headers="d1051e50 ">
+<p>6</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e177 d1051e53 "><p>
+<code class="codeph">.\datapatch -sanity_checks (optional)</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e177 d1051e56 ">
+<p>6</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e177 d1051e59 "><p>
+<code class="codeph">cd %ORACLE_HOME%\OPatch</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e177" headers="d1051e50 ">
+<p>7</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e177 d1051e53 "><p>
+<code class="codeph">.\datapatch -verbose</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e177 d1051e56 ">
+<p>7</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e177 d1051e59 "><p>
+<code class="codeph">.\datapatch -sanity_checks (optional)</code></p>
+</td>
+</tr>
+
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e192" headers="d1051e50 ">
+<p></p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e192 d1051e53 ">
+<p></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e192 d1051e56 ">
+<p>8</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e192 d1051e59 "><p>
+<code class="codeph">.\datapatch -verbose</code></p>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+<!-- class="inftblhruleinformal" -->
+<p class="tablefootnote"><sup class="tablefootnote"> Footnote 1 </sup>It is recommended 
+				  that the post-installation step be run on all pluggable databases. However, the command, 
+				  <code>SQL&gt; ALTER PLUGGABLE DATABASE <i>&lt;pdb_name&gt;</i> OPEN</code>,
+                    could be substituted to only open certain pluggable databases (PDBs) in the
+                    single or multitenant database. Doing so results in the
+                    post-installation step only being run on the multitenant container database (CDB) and opened
+                    PDBs. To update a pluggable database at a later date
+                    (skipped or newly plugged in), open the database using the 
+					<code>ALTER PLUGGABLE DATABASE</code> command
+                    mentioned previously and rerun the Datapatch utility. See My
+                    Oracle Support Document 
+					<a href="https://support.oracle.com/support/?documentId=KB150931">KB150931</a>
+                    <span class="italic"> Multitenant Unplug/Plug Best Practices</span>
+                    for more information about the procedure for
+                    unplugging or plugging with different patch releases (in both
+                    directions).</p>
+					<p>The Datapatch utility runs the
+                    necessary apply scripts to load the modified SQL files into
+                    the database. An entry is added to the <code>dba_registry_sqlpatch</code>
+                    view reflecting the patch application. In the <code>dba_registry_sqlpatch</code>
+                    view, verify that the Status for <code>APPLY</code> is <code>SUCCESS</code>. For any
+                    other Status, refer to My Oracle Support Document
+                    <a href="https://support.oracle.com/support/?documentId=KA1374">KA1374</a>
+                    <span class="italic">Troubleshooting Assistant: 12c Datapatch Issues</span>.</p>
+</li>
+                <li>
+                  <p>Check the following log files in <code>%ORACLE_BASE%\cfgtoollogs\sqlpatch\38818049\&lt;<i>unique_patch_ID</i>&gt;</code> for errors where <code><span class="codeinlineitalic">database_SID
+                      </span></code> is the database system identifier (SID), <code><span
+                        class="codeinlineitalic">cdb_name</span></code> is the
+                    name of the multitenant container database, and <code><span
+                        class="codeinlineitalic">timestamp</span></code> is of
+                    the form YYYYMMMDD_HH_MM_SS.</p>
+				  <p>
+                  <code>38818049_apply_&lt;<i>database_SID</i>&gt;_&lt;<i>cdb_name</i>&gt;_&lt;<i>timestamp</i>&gt;.log</code></p>
+                </li>
+                <li>
+				<p>Any databases that have invalid objects after the processing 
+                  of the Datapatch should run <code>utlrp.sql</code> to revalidate those
+                  objects. For example:</p>
+				  <p>
+                  <code>
+				  cd %ORACLE_HOME%\rdbms\admin<br />
+				  sqlplus /nolog<br />
+				  SQL&gt; CONNECT / AS SYSDBA<br />
+				  SQL&gt; @utlrp.sql</code></p>
+                </li>
+              </ol>
+            </div>
+			
+            <!-- class="sect3" --></div>
+          <!-- class="sect2" --> <a id="BGBIEHIB" name="BGBIEHIB"></a>
+          <div class="sect2">
+            <h3 class="sect2"><span class="secnum">3.4</span> Patch
+              Post-Installation Instructions for Databases Created or Upgraded
+              After Installation of This Patch in the Oracle Home</h3>
+			  
+            <p>You must process the steps in <a href="#CEGBIEDI">Section 3.3.1, "Load Modified SQL
+                Files into the Database"</a> for any new database. There are no
+              actions required for databases that have been upgraded.</p>
+          </div>
+		  
+          <!-- class="sect2" -->
+        <!-- class="sect1" --> <a id="BABEHDHB" name="BABEHDHB"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+          <h2 class="sect1"><span class="secnum">4</span> Deinstallation</h2>
+		  <p>
+          These instructions apply if you need to deinstall the patch.</p>
+          <ul>
+            <li>
+              <p><a href="#CHDCDABC">Section 4.1, "Patch Deinstallation Instructions"</a></p>
+            </li>
+            <li>
+              <p><a href="#CHDIIEFA">Section 4.2, "Patch Post-Deinstallation Instructions"</a></p>
+            </li>
+          </ul>
+		  
+          <a id="CHDCDABC" name="CHDCDABC"></a>
+          <div class="sect2">
+            <h3 class="sect2"><span class="secnum">4.1</span> Patch Deinstallation Instructions</h3>
+			
+              <p>The following sections describe the patch deinstallation instructions.</p>
+
+			  <h4>4.1.1 Patch Deinstallation Instructions for a Single Instance Database Environment</h4>
+			  
+            <p>Follow these steps:</p>
+            <ol>
+              <li>
+                <p>Shut down all instances and listeners associated with the
+                  Oracle home that you are updating. For more information, see <span
+                    class="italic">Oracle Database Administrator's Guide</span>.</p>
+              </li>
+              <li>
+                <p>Set the <code>ORACLE_HOME</code> environment variable
+                  to point to your Oracle home and then run the OPatch utility
+                  by entering the following command:
+                </p>
+                <p><code>opatch rollback -id 38818049 </code></p> 
+              </li>
+              <li>
+                <p>If there are errors, then refer to <a href="#BGBGADGB">Section 5, "Known Issues"</a>.</p>
+              </li>
+            </ol>
+          </div>
+          <h4 class="sect2"><span class="secnum">4.1.2</span> Patch
+            Deinstallation Instructions for an Oracle RAC Environment – Rolling Downgrade<br />
+          </h4>
+		  <p>
+          The following procedure describes how to rollback the patch from your Oracle 
+          RAC environment in a rolling manner. The rolling downgrade allows 
+          one node to be downgraded while the other nodes are running.</p>
+		  <p>
+          This requires no downtime because only one node is downgraded at a time.
+          Other nodes can be up and running during downgrade on the local node.</p>
+		  <p>
+		  You should have administrative access to run the following procedure. This procedure assumes the following settings: </p>
+		  <p>
+            <code>GI_HOME = c:\app\grid\19.0\grid_1<br />
+            RDBMS_HOME = c:\app\product\19.0\dbhome_1</code></p>
+
+          <p><b>NOTE: Follow these steps on each node in the
+              cluster, one node at a time. Do not downgrade more
+              than one node at a time.</b>
+          </p>
+          <ol start="1">
+            <li>
+			<p><b>Grid home: </b>Set <code>ORACLE_HOME</code> to point to the Oracle Grid Infrastructure home using the following command:
+              </p>
+              <p>
+              <code>set ORACLE_HOME=c:\app\grid\19.0\grid_1</code></p>
+            </li>
+            <li>
+              <p>Stop Oracle Cluster Registry (OCR) related resources, Oracle High Availability Services daemon 
+                (OHASD), all Oracle services, and unlock the Grid home on the local
+                node.</p>
+                <p>
+                To shutdown the stack and unlock the GI_HOME on the local node, 
+                run one of the following commands: </p>
+                <ul>
+                  <li>
+				  <p>If this is not an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\rootcrs.bat -prepatch</code> </p>
+                  </li>
+                  <li>
+				  <p>If this is an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\roothas.bat -prepatch</code></p>
+                  </li>
+                </ul>
+            </li>
+            <li>
+			<p>Verify that there are no resources running on the node to be downgraded by
+                running the following command from another node that has Oracle Grid Infrastructure 
+                running:</p>
+                <p>
+              <code>crsctl stat res -t -init</code></p>
+			  </li>
+            <li>
+			<p>Use the Computer Management Services GUI (<code>services.msc</code>) to
+              ensure that all Oracle services are stopped on that node by running this command:</p>
+              <p>
+              <code>net start | findstr /i ora</code></p>
+              <p>
+              If any service is found running, then use the Computer Management
+              Services GUI or the <code>net stop</code> command to stop them. For example: </p>
+			  <p>
+              <code>net stop OracleRemExecService</code></p>
+            </li>
+            <li>
+			<p>Stop the OraFenceService by running this command:</p>
+              <p>
+              <code>net stop OraFenceService</code></p>
+            </li>
+            <li>
+              <p>Rollback the patch from the Grid home by running this command:</p>
+			  <p>
+              <code>opatch rollback -id 38818049 -local</code></p>
+            </li>
+            <li>
+			<p>Update the Oracle Fence driver by running the following commands:</p>
+            <p>
+              <code>crssetup.exe deinstallfence<br />
+              crssetup.exe installfence</code></p>
+			  </li>
+            <li>
+			<p>Start the OraFenceService by running this command:</p>
+              <p>
+              <code>net start OraFenceService</code></p>
+			  </li>
+            <li>
+			<p>Restart the stack on the local node by running one of the following commands:</p>
+                <ul>
+                  <li>
+				  <p>If this is not an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\rootcrs.bat -postpatch -rollback</code> </p>
+                  </li>
+                  <li>
+				  <p>If this is an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\roothas.bat -postpatch -rollback</code></p>
+                  </li>
+                </ul>
+				</li>
+            <li>
+			<p><b>Oracle home: </b>Set <code>ORACLE_HOME</code> to point to the Oracle home using this command:</p>
+            <p>
+              <code>set ORACLE_HOME=c:\app\product\19.0\dbhome_1</code></p>
+
+            <li>
+			<p>Stop the database instance running on the local node by running these commands:</p>
+            <p>
+              <code>%ORACLE_HOME%\bin\srvctl stop instance -d dbname -i &lt;<i>instance_name</i>&gt;<br />
+              net stop OracleService%ORACLE_SID%</code></p>
+            </li>
+            <li>
+			<p>Rollback the patch from the Grid home by running this command:</p>
+			<p>
+			<code>opatch rollback -id 38818049 -local</code></p>
+            </li>
+            <li>
+			<p>Start the database instance on the local node by running this command:</p>
+               <p>
+			   <code>%ORACLE_HOME%\bin\srvctl start instance -d dbname -i &lt;<i>instance_name</i>&gt;</code></p>
+			   </li>
+            <li>
+			<p>If there are errors, then refer to 
+			<a href="#BGBGADGB">Section 5, "Known Issues</a>".</p>
+            </li>
+          </ol>
+
+          <h4> 4.1.3 Patch Deinstallation Instructions for an Oracle RAC Environment – Non-Rolling Downgrade
+          </h4>
+		  <p>
+          The following procedure describes how to rollback the patch from your Oracle 
+          RAC environment in a non-rolling manner. This procedure allows all
+          nodes to be downgraded simultaneously.</p>
+		  <p>
+          The non-rolling downgrade requires complete downtime. The entire
+          cluster should be down for this procedure. </p>
+		  
+          <p> You should have administrative access to run the following procedure. This procedure assumes the following settings: </p>
+		  <p>
+          <code>GI_HOME = c:\app\grid\19.0\grid_1<br />
+          RDBMS_HOME = c:\app\product\19.0\dbhome_1</code></p>
+          <p>
+          <b>NOTE: Each of the steps listed in this
+            procedure can be processed on each node simultaneously.</b></p>
+			
+          <ol start="1">
+            <li>
+			<p>Run the following command on each node in the cluster:</p>
+              <p>
+              <code>crsctl stop crs</code></p>
+			</li>
+            <li>
+			<p>Repeat steps 3 to 13 on each node in the cluster. </p>
+            </li>
+            <li>
+			<p><b>Grid home: </b>Set <code>ORACLE_HOME</code> to point to the Oracle Grid 
+			Infrastructure home using this command:
+              </p>
+              <p>
+              <code>set ORACLE_HOME=c:\app\grid\19.0\grid_1</code></p>
+            </li>
+            <li>
+              <p>Unlock the Grid home by running one of the following commands:</p>
+				<ul>
+                  <li>
+				  <p>If this is not an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\rootcrs.bat -prepatch -nonrolling</code> </p>
+                  </li>
+                  <li>
+				  <p>If this is an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\roothas.bat -prepatch -nonrolling</code></p>
+                  </li>
+                </ul>
+            </li>
+            <li>
+			<p>Use the Computer Management Services GUI (<code>services.msc</code>) to
+              ensure that all Oracle services are stopped on that node by running this command:</p>
+              <p>
+              <code>net start | findstr /i ora</code></p>
+              <p>
+              If any service is found running, then use the Computer Management
+              Services GUI or the <code>net stop</code> command to stop them. For example:</p>
+			  <p>
+              <code>net stop OracleRemExecService</code></p>
+            </li>
+            <li>
+			<p>Stop the OraFenceService by running this command:</p>
+              <p>
+              <code>net stop OraFenceService</code></p>
+            </li>
+            <li>
+              <p>Rollback the patch from Grid home by running this command:</p>
+			  <p>
+              <code>opatch rollback -id 38818049 -local</code></p>
+            </li>
+            <li>
+			<p>Update the Oracle Fence driver by running the following commands:</p>
+                  <p>
+              <code>crssetup.exe deinstallfence<br />
+              crssetup.exe installfence</code></p>
+              </li>
+            <li>
+			<p>Start the OraFenceService by running this command:</p>
+              <p>
+              <code>net start OraFenceService</code></p>
+			  </li>
+            <li>
+			<p>Restart the stack on the local node by running one of the following commands:</p>
+				  <ul>
+                  <li>
+				  <p>If this is not an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\rootcrs.bat -postpatch -nonrolling -rollback</code> </p>
+                  </li>
+                  <li>
+				  <p>If this is an Oracle Restart home, then run this command:</p>
+                    <p><code>%ORACLE_HOME%\crs\install\roothas.bat -postpatch -nonrolling -rollback</code></p>
+                  </li>
+                </ul>
+				</li>
+            <li>
+			<p><b>Oracle home:</b> Set <code>ORACLE_HOME</code> to point to the Oracle home using this command:</p>
+                <p>
+				<code>set ORACLE_HOME=c:\app\product\19.0\dbhome_1</code></p>
+				</li>
+            <li>
+			<p>Stop the database instance running on the local node by running this command: </p>
+            <p>
+                <code>%ORACLE_HOME%\bin\srvctl stop instance -d dbname -i &lt;<i>instance_name</i>&gt;<br />
+			    <net stop OracleService%ORACLE_SID%</code></p>
+            </li>
+            <li>
+			<p>Rollback the patch from Oracle home by running this command:</p>
+			<p>
+              <code>opatch rollback -id 38818049 -local</code></p>
+			  </li>
+            <li>
+			<p>Start the database when all nodes have been unpatched using this command:</p>
+			<p>
+              <code>%ORACLE_HOME%\bin\srvctl start database -d dbname</code></p>
+			  <p><b>Note:</b> Run this step only after all               
+			nodes have been unpatched. This step can be run on any node.</p>
+            </li>
+            <li>
+              <p>If there are errors, then refer to <a href="#BGBGADGB">Section 5, "Known Issues"</a>.</p>
+            </li>
+          </ol>
+		  
+          <!-- class="sect2" --> <a id="CHDIIEFA" name="CHDIIEFA"></a>
+          <div class="sect2">
+            <h3 class="sect2"><span class="secnum">4.2</span> Patch Post-Deinstallation Instructions<br />
+            </h3>
+			
+            <p>After deinstalling the patch, process the steps in the following sections.</p>
+			
+            <a id="BABDCJEG" name="BABDCJEG"></a>
+            <div class="sect3"><!-- infolevel="all" infotype="General" -->
+              <h4 class="sect3"><span class="secnum">4.2.1</span> Patch
+                Post-Deinstallation Instructions for a Single Instance Database
+                Environment</h4>
+				
+              <p>Datapatch is run to complete the post-deinstallation SQL deployment
+                for the patch being deinstalled. For further details about
+                Datapatch, including known issues and workarounds to common
+                problems, see <span class="italic">Datapatch: Database 12c or later 
+                  Post Patch SQL Automation</span> 
+				  (Doc ID <a href="https://support.oracle.com/support/?documentId=KB148594">KB148594</a>).</p>
+				  
+              <p>Follow these steps:</p>
+              <ol>
+                <li>
+				<p>Start the <code>OracleService%ORACLE_SID%</code> and Oracle Listener
+                  Services if already not started. Ensure that all database
+                  instances running from the <code>ORACLE_HOME</code> that 
+                  you just patched are started. </p></li>
+                <li>
+                  <p>For each separate database running on the same shared
+                    Oracle home being patched, run the Datapatch 
+                    utility as described in <a href="#BABCJFBA">Table 2</a>. If this is Oracle RAC,
+                    then run the Datapatch utility on only one instance.</p>
+					
+                  <div class="tblformal" id="GUID-BD871B87-445F-4368-9FE0-989C9ACA0E03__BABCDAGJ">
+				  <p class="titleintable">Table 2 Steps to Run the datapatch Utility for Non-CDB or Non-PDB Database Versus 
+				  Multitenant (CDB/PDB) Database</p>
+
+<table cellpadding="4" cellspacing="0" class="Formal" title="Steps to Run the datapatch Utility for 
+Non-CDB or Non-PDB Database Versus Multitenant (CDB/PDB) Database" summary="Steps to run datapatch 
+script for Non-CDB or Non-PDB Database versus multitenant (CDB/PDB)." width="90%" frame="hsides" border="1" rules="rows">
+<thead><tr align="left" valign="top"><th align="left" valign="bottom" width="9%" id="d1051e50">Steps</th>
+<th align="left" valign="bottom" width="20%" id="d1051e53">Non-CDB or Non-PDB Database</th>
+<th align="left" valign="bottom" width="9%" id="d1051e56">Steps</th>
+<th align="left" valign="bottom" width="40%" id="d1051e59">Multitenant (CDB/PDB) Database</th>
+</tr>
+</thead>
+<tbody>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e64" headers="d1051e50 ">
+<p>1</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e64 d1051e53 "><p><code class="codeph">sqlplus /nolog</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e64 d1051e56 ">
+<p>1</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e64 d1051e59 "><p><code class="codeph">sqlplus /nolog</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e79" headers="d1051e50 ">
+<p>2</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e79 d1051e53 "><p><code class="codeph">SQL&gt; Connect / as sysdba</code></p>
+</td>
+<td align="left" valign="top" width="9" headers="d1051e79 d1051e56 ">
+<p>2</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e79 d1051e59 "><p><code class="codeph">SQL&gt; Connect / as sysdba</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e94" headers="d1051e50 ">
+<p>3</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e94 d1051e53 ">
+<p><code class="codeph">SQL&gt; startup</code> 
+</p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e94 d1051e56 ">
+<p>3</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e94 d1051e59 "><p>
+<code class="codeph">SQL&gt; startup</code>
+</p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e118" headers="d1051e50 ">
+<p>4</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e118 d1051e53 "><p>
+<code class="codeph">SQL&gt; quit</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e118 d1051e56 ">
+<p>4</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e118 d1051e59 "><p>
+<code class="codeph">SQL&gt; alter pluggable database all</code> <code class="codeph">open</code>
+<code class="codeph">;</code><a id="sthref3" name="sthref3" href="#sthref3"
+
+                                onclick="footdisplay(1,&quot;It is recommended that the post-installation step be run on all pluggable 
+								databases. However, the command, \u003ccode dir=\&quot;ltr\&quot;\u003eSQL\u003e ALTER 
+								PLUGGABLE DATABASE\u003c/code\u003e \u003ccode 
+								dir=\&quot;ltr\&quot;\u003e\u003cspan 
+								class=\&quot;codeinlineitalic\&quot;\u003epdb_name\u003c/span\u003e\u003c/code\u003e 
+								\u003ccode dir=\&quot;ltr\&quot;\u003eOPEN\u003c/code\u003e, could be substituted to only 
+								open certain PDBs in the single or multitenant database. Doing so results in the post-
+								installation step only being run on the CDB and opened PDB's. To update a pluggable database 
+								at a later date (skipped or newly plugged in), open the database using the \u003ccode 
+                                dir=\&quot;ltr\&quot;\u003eALTER PLUGGABLE DATABASE\u003c/code\u003e command mentioned 
+								previously and rerun the Datapatch utility. See My Oracle Support Document \u003ca 
+								target=\&quot;toc\&quot; 
+								href=\&quot;https://support.oracle.com/support/?documentId=KB150931\&quot;\u003eKB150931\u003c/a\u003
+								\u003cspan class=\&quot;italic\&quot;\u003eMultitenant Unplug/Plug Best Practices\u003c/span\u003e 
+								for more information about the procedure for unplugging or plugging with different patch 
+								releases (in both directions).&quot;)"><sup class="tablefootnote">Foot 1 </sup></a></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e162" headers="d1051e50 ">
+<p>5</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e162 d1051e53 "><p>
+<code class="codeph">cd %ORACLE_HOME%\OPatch</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e162 d1051e56 ">
+<p>5</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e162 d1051e59 "><p>
+<code class="codeph">SQL&gt; quit</code></p>
+</td>
+</tr>
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e177" headers="d1051e50 ">
+<p>6</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e177 d1051e53 "><p>
+<code class="codeph">.\datapatch -sanity_checks (optional)</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e177 d1051e56 ">
+<p>6</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e177 d1051e59 "><p>
+<code class="codeph">cd %ORACLE_HOME%\OPatch</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e177" headers="d1051e50 ">
+<p>7</p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e177 d1051e53 "><p>
+<code class="codeph">.\datapatch -verbose</code></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e177 d1051e56 ">
+<p>7</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e177 d1051e59 "><p>
+<code class="codeph">.\datapatch -sanity_checks (optional)</code></p>
+</td>
+</tr>
+
+<tr align="left" valign="top"><td align="left" valign="top" width="9%" id="d1051e192" headers="d1051e50 ">
+<p></p>
+</td>
+<td align="left" valign="top" width="20%" headers="d1051e192 d1051e53 ">
+<p></p>
+</td>
+<td align="left" valign="top" width="9%" headers="d1051e192 d1051e56 ">
+<p>8</p>
+</td>
+<td align="left" valign="top" width="40%" headers="d1051e192 d1051e59 "><p>
+<code class="codeph">.\datapatch -verbose</code></p>
+</td>
+</tr>
+
+</tbody>
+</table>
+
+</div>
+<!-- class="inftblhruleinformal" -->
+<p class="tablefootnote"><sup class="tablefootnote"> Footnote 1 </sup>It is recommended 
+				  that the post-installation step be run on all pluggable databases. However, the command, 
+				  <code>SQL&gt; ALTER PLUGGABLE DATABASE <i>&lt;pdb_name&gt;</i> OPEN</code>,
+                    could be substituted to only open certain pluggable databases (PDBs) in the
+                    single or multitenant database. Doing so results in the
+                    post-installation step only being run on the multitenant container database (CDB) and opened
+                    PDBs. To update a pluggable database at a later date
+                    (skipped or newly plugged in), open the database using the 
+					<code>ALTER PLUGGABLE DATABASE</code> command
+                    mentioned previously and rerun the Datapatch utility. See My
+                    Oracle Support Document 
+					<a href="https://support.oracle.com/support/?documentId=KB150931">KB150931</a>
+                    <span class="italic"> Multitenant Unplug/Plug Best Practices</span>
+                    for more information about the procedure for
+                    unplugging or plugging with different patch releases (in both
+                    directions).</p>
+					<p>The Datapatch utility runs the
+                    necessary rollback scripts. An entry is added to the <code>dba_registry_sqlpatch</code>
+                    view reflecting the patch application. In the <code>dba_registry_sqlpatch</code>
+                    view, verify that the Status for <code>ROLLBACK</code> is <code>SUCCESS</code>. For any
+                    other Status, refer to My Oracle Support Document
+                    <a href="https://support.oracle.com/support/?documentId=KA1374">KA1374</a>
+                    <span class="italic">Troubleshooting Assistant: 12c Datapatch Issues</span>.</p>
+                </li>
+                <li>
+                  <p>Check the following log files in <code>%ORACLE_BASE%\cfgtoollogs\sqlpatch\38818049\&lt;<i>unique_patch_ID</i>&gt;</code> for errors where <code><span class="codeinlineitalic">
+				  database_SID</span></code> is the database system identifier (SID), <code><span
+                        class="codeinlineitalic">cdb_name</span></code> is the
+                    name of the multitenant container database, and <code><span
+                        class="codeinlineitalic">timestamp</span></code> is of
+                    the form YYYYMMMDD_HH_MM_SS.</p>
+					  <p>
+                  <code>38818049_rollback_&lt;<i>database_SID</i>&gt;_&lt;<i>cdb_name</i>&gt;_&lt;<i>timestamp</i>&gt;.log</code></p>
+                </li>
+                <li>
+				<p>Databases that have invalid objects after the processing 
+                  of Datapatch should run <code>utlrp.sql</code> to revalidate those
+                  objects. For example:</p>
+				  <p>
+                  <code>
+				  cd %ORACLE_HOME%\rdbms\admin<br />
+				  sqlplus /nolog<br />
+				  SQL&gt; CONNECT / AS SYSDBA<br />
+				  SQL&gt; @utlrp.sql</code></p>
+                </li>
+              </ol>
+            </div>
+          </div>
+		  
+          <div class="sect2">
+            <h3 class="sect2"><span class="secnum">4.2.2</span> Patch
+              Post-Deinstallation Instructions for Oracle RAC Environment</h3>
+			  
+            <p>Follow the instructions listed in Section <a href="#CHDIIEFA">Section 4.2, "Patch Post-Deinstallation
+                Instructions"</a> <span class="bolditalic">only
+                on</span> the node for which the steps in <a href="#CEGBIEDI">Section 3.3.1, "Load Modified SQL
+                Files into the Database"</a> were processed during the patch
+              application.</p>
+			  
+            <p>All other instances can be started and accessed as usual while
+              you are processing the deinstallation steps.</p>
+          </div>
+          <!-- class="sect2" --></div>
+		  
+        <!-- class="sect1" --> <a id="BGBGADGB" name="BGBGADGB"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+          <h2 class="sect1"><span class="secnum">5</span> Known Issues</h2>
+		  
+          <p>For information about OPatch issues, see My Oracle Support Document
+            <a href="https://support.oracle.com/support/?documentId=KB133615">KB133615</a> 
+            <span class="italic">Primary Note for OPatch</span>.</p>
+			
+          <p>For issues documented after the release of this patch, see My
+            Oracle Support Document <a href="https://support.oracle.com/support/?documentId=KB869205">KB869205</a> 
+            <span class="italic">Oracle Database 19c Release Update & Release Update Revision
+              April 2026 Known Issues</span>.</p>
+			  
+          <p>Other known issues are as follows.</p>
+		  
+          <dl>
+            <dd><a id="sthref6" name="sthref6"></a></dd>
+            <dt class="seghead">Issue 1 </dt>
+            <dd>
+              <p>The following ignorable errors may be encountered while running
+                the <code>datapatch/catbundle.sql</code> script or
+                its rollback script:</p>
+              <pre xml:space="preserve" class="oac_no_warn" dir="ltr">ORA-00942: table or view does not exist
+ORA-00955: name is already used by an existing object
+ORA-01430: column being added already exists in table
+ORA-01432: public synonym to be dropped does not exist
+ORA-01434: private synonym to be dropped does not exist
+ORA-01435: user does not exist
+ORA-01917: user or role 'XDB' does not exist
+ORA-01920: user name '&lt;user-name&gt;' conflicts with another user or role name
+ORA-01921: role name '&lt;role name&gt;' conflicts with another user or role name
+ORA-01927: cannot REVOKE privileges you did not grant
+ORA-01952: system privileges not granted to 'WKSYS'
+ORA-02289: sequence does not exist 
+ORA-02303: cannot drop or replace a type with type or table dependents
+ORA-02443: Cannot drop constraint - nonexistent constraint
+ORA-04043: object &lt;object-name&gt; does not exist
+ORA-06512: at line &lt;line number&gt;. If this error follow any of above errors, then can be safely ignored.
+ORA-14452: attempt to create, alter or drop an index on temporary table already in use
+ORA-29809: cannot drop an operator with dependent objects
+ORA-29830: operator does not exist
+ORA-29832: cannot drop or replace an indextype with dependent indexes
+ORA-29844: duplicate operator name specified 
+ORA-29931: specified association does not exist</pre>
+            </dd>
+            <dd>
+              <pre xml:space="preserve" class="oac_no_warn" dir="ltr">ORA-02261: such unique or primary key already exists in the table<br />ORA-02275: such a referential constraint already exists in the table </pre>
+            </dd>
+            <dd>
+              <pre xml:space="preserve" class="oac_no_warn" dir="ltr">ORA-05738: operation not allowed on the Oracle internal table</pre>
+            </dd>
+          </dl>
+     <b>Issue 2</b>
+            <p>When running this command, the script might fail with an error similar to the following:</p>
+			<code
+			'%ORACLE_HOME%\crs\install\rootcrs.bat -prepatch' 
+			<br /><br />
+			<i>Unterminated \g... pattern in regex; marked by &lt;-- HERE in m/c:\app\g &lt;-- </i> <br />
+            <i>HERE rid\19.0\grid_1/ at c:\app\grid\19.0\grid</i><br />
+                <br />
+            <i>_1\crs\install/crspatch.pm line 2989</i>
+                </code>
+			
+			<p>This is a known issue on 19.3 Windows release. To resolve this, download the patch for bug 
+			<a href="https://updates.oracle.com/download/30094077.html">30094077</a>, 
+			apply it to Grid home and then proceed with this command:</p>
+			<code>
+			'%ORACLE_HOME%\crs\install\rootcrs.bat -prepatch'
+			</code><br /><br />
+
+          <b>Issue 3</b>
+        <p>If you upgrade this patch on top of release 19.5, then you will face the following issue. 
+		See My Oracle Support Document <a href="https://support.oracle.com/support/?documentId=KB105340">KB105340</a> 
+		<span class="italic">Oracle Database Windows Bundle Patches 19.0.0.0 Known Issues</span> for more information.
+        </p>
+        <p><code>NApply</code> was not able to restore the home. Invoke the following scripts to restore the 
+		<code>ORACLE_HOME</code>:</p>
+		  <p><code>restore.[sh,bat]</code><br />
+          <code>make.txt</code> (Unix only)
+		  </p>
+          <p>These scripts are located at:</p>
+		  <p>
+          <code>"C:\v\ORACLE_HOME\.patch_storage\NApply\2020-01-14_03-40-41AM"<br />
+          <br />
+          UtilSession failed:<br />
+          ApplySession failed in system modification phase...<br />
+          'ApplySession::apply failed: <br />
+		  Copy failed from 'C:\ORACLE_HOME\30445947\files\network\tools\help\mgr\help\mgr_help.jar'
+          to 'C:\ORACLE_HOME\network\tools\help\mgr\help\mgr_help.jar'...</code></p>
+		  
+        <p><b>Workaround:</b></p>
+         <p>You have to remove <code>mgr_help.jar</code> from your Oracle home 
+          path <code>C:\ORACLE_HOME\network\tools\help\mgr\help</code> and apply the patch for release 19.6.
+          </p>
+		</div>
+		
+        <a id="CHDDJHFI" name="CHDDJHFI"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+          <h2 class="sect1"><span class="secnum">6</span> References</h2>
+		  
+          <p>The following documents are references for this patch:
+          </p>
+		  
+          <p>Document <a href="https://support.oracle.com/CSP/main/article?cmd=show&amp;type=NOT&amp;id=35943157.8">35943157.8</a>
+		  <font style="font-style: italic;">
+		  Database Release Update 19.31.0.0.260421</font>
+          </p>
+		  
+		  <p>Document <a href="https://support.oracle.com/support/?documentId=KA19">KA19</a>
+            <span class="italic"> 19c Database Upgrade - Self Guided Assistance with Best Practices</span></p>
+
+          <p>Document <a href="https://support.oracle.com/support/?documentId=KB106822">KB106822</a>
+            <span class="italic"> Primary Note for Database Quarterly Release Updates</span></p>
+			
+          <p>Document <a href="https://support.oracle.com/support/?documentId=KB148594">KB148594</a>
+            <span class="italic"> Datapatch: Database 12c or later Post Patch SQL Automation</span></p>
+			
+          <p>Document <a href="https://support.oracle.com/support/?documentId=KB133615">KB133615</a>
+            <span class="italic"> Primary Note for OPatch</span></p>
+			
+          <p>Document <a href="https://support.oracle.com/support/?documentId=KB151444" 
+		  target="_blank">KB151444</a>
+            <span class="italic"> Primary Note DST FAQ : Updated DST Transitions and New Time Zones in Oracle RDBMS 
+			and OJVM Time Zone File Patches</span></p>
+			  
+          <p>Document <a href="https://support.oracle.com/support/?documentId=KB145571">KB145571</a>
+            <span class="italic"> Database Patch Conflict Resolution</span></p>
+          
+          <p>Document <a href="https://support.oracle.com/support/?documentId=KB850150">KB850150</a>
+            <span class="italic"> Database 19 Release Updates and Revisions Bugs Fixed Lists</span></p>
+
+	  <p>Document <a href="https://support.oracle.com/support/?documentId=KA1376">KA1376</a>
+            <span class="italic">Troubleshooting Assistant: Patching Oracle Database/Client</span></p>	  
+        </div>
+		
+        <!-- class="sect1" --> <a id="BABCGCAB" name="BABCGCAB"></a>
+        <div class="sect1"><!-- infolevel="all" infotype="General" -->
+          <h2 class="sect1"><span class="secnum">7</span> Bugs Fixed by This Patch</h2>
+          <div class="sect2"><!-- infolevel="all" infotype="General" --><a id="sthref7" name="sthref7"></a>
+            <div>
+              <p>See the following My Oracle Support Documents:</p>
+			  <ul>
+			  <li>
+			  <p>
+              <i>Database 19 Release Updates and Revisions Bugs Fixed Lists</i> (Doc ID 
+			  <a href="https://support.oracle.com/support/?documentId=KB850150">KB850150</a>)</p>
+			  </li>
+			  <li>
+			  <p>
+			  <i>Grid Infrastructure 19 Release Updates and Revisions Bugs Fixed Lists</i> (Doc ID 
+                 <a href="https://support.oracle.com/support/?documentId=KB718940">KB718940</a>)
+                    </p>
+				  </li>
+              </ul>
+            </div>
+          </div>
+          <!-- class="sect2" --></div>
+		  
+        <!-- class="sect1" --> <a id="BABDDGEI" name="BABDDGEI"></a>
+        <div class="sect1">
+          <h2 class="sect1"><span class="secnum">8</span> Documentation Accessibility</h2>
+		  
+        <p>For information about Oracle's commitment to accessibility, visit the Oracle Accessibility Program website 
+		at <code><a href="http://www.oracle.com/pls/topic/lookup?ctx=acc&id=docacc" target="_blank">http://www.oracle.com/pls/topic/lookup?ctx=acc&id-docacc</a></code>.</p>
+        <a id="sthref43" name="sthref43"></a>
+        <p class="subhead2">Access to Oracle Support</p>
+        <p>Oracle customers that have purchased support have access to electronic support through My Oracle Support. For information, 
+		visit <code><a href="http://www.oracle.com/pls/topic/lookup?ctx=acc&id=info" target="_blank">http://www.oracle.com/pls/topic/lookup?ctx=acc&id=info</a></code>
+          or visit <code><a href="http://www.oracle.com/pls/topic/lookup?ctx=acc&id=trs" target="_blank">http://www.oracle.com/pls/topic/lookup?ctx=acc&id=trs</a></code>
+          if you are hearing impaired.</p>
+        </div>
+        <!-- class="sect1" --> <a id="sthref9" name="sthref9"></a>
+        <hr />
+        <p>Patch 38818049 - Windows Database Bundle Patch 19.31.0.0.260421</p>
+		
+<p>Copyright © 2006, 2026, Oracle and/or its affiliates.</p>
+
+      <p>This software and related documentation are provided under a license agreement containing restrictions 
+	  on use and disclosure and are protected by intellectual property laws. Except as expressly permitted in 
+	  your license agreement or allowed by law, you may not use, copy, reproduce, translate, broadcast, modify, 
+	  license, transmit, distribute, exhibit, perform, publish, or display any part, in any form, or by any means. 
+	  Reverse engineering, disassembly, or decompilation of this software, unless required by law for 
+	  interoperability, is prohibited.</p>
+	  
+      <p>The information contained herein is subject to change without notice and is not warranted to be error-free. 
+	  If you find any errors, please report them to us in writing.</p>
+	  
+      <p>If this is software, software documentation, data (as defined in the Federal Acquisition Regulation), or 
+	  related documentation that is delivered to the U.S. Government or anyone licensing it on behalf of the 
+	  U.S. Government, then the following notice is applicable:</p>
+	  
+      <p>U.S. GOVERNMENT END USERS: Oracle programs (including any operating system, integrated software, any 
+	  programs embedded, installed, or activated on delivered hardware, and modifications of such programs) 
+	  and Oracle computer documentation or other Oracle data delivered to or accessed by U.S. Government end 
+	  users are "commercial computer software," "commercial computer software documentation," or "limited 
+	  rights data" pursuant to the applicable Federal Acquisition Regulation and agency-specific supplemental 
+	  regulations. As such, the use, reproduction, duplication, release, display, disclosure, modification, 
+	  preparation of derivative works, and/or adaptation of i) Oracle programs (including any operating 
+	  system, integrated software, any programs embedded, installed, or activated on delivered hardware, 
+	  and modifications of such programs), ii) Oracle computer documentation and/or iii) other Oracle data, 
+	  is subject to the rights and limitations specified in the license contained in the applicable contract. 
+	  The terms governing the U.S. Government's use of Oracle cloud services are defined by the applicable 
+	  contract for such services. No other rights are granted to the U.S. Government.</p>
+	  
+      <p>This software or hardware is developed for general use in a variety of information management 
+	  applications. It is not developed or intended for use in any inherently dangerous applications, 
+	  including applications that may create a risk of personal injury. If you use this software or hardware 
+	  in dangerous applications, then you shall be responsible to take all appropriate fail-safe, backup, 
+	  redundancy, and other measures to ensure its safe use. Oracle Corporation and its affiliates disclaim any 
+	  liability for any damages caused by use of this software or hardware in dangerous applications.</p>
+	  
+      <p>Oracle®, Java, MySQL, and NetSuite are registered trademarks of Oracle and/or its affiliates. Other 
+	  names may be trademarks of their respective owners.</p>
+	  
+      <p>Intel and Intel Inside are trademarks or registered trademarks of Intel Corporation. All SPARC 
+	  trademarks are used under license and are trademarks or registered trademarks of SPARC 
+	  International, Inc. AMD, Epyc, and the AMD logo are trademarks or registered trademarks of Advanced 
+	  Micro Devices. UNIX is a registered trademark of The Open Group.</p>
+	  
+	  <p>This software or hardware and documentation may provide access to or information about content, 
+	  products, and services from third parties. Oracle Corporation and its affiliates are not responsible 
+	  for and expressly disclaim all warranties of any kind with respect to third-party content, products, 
+	  and services unless otherwise set forth in an applicable agreement between you and Oracle. Oracle 
+	  Corporation and its affiliates will not be responsible for any loss, costs, or damages incurred due 
+	  to your access to or use of third-party content, products, or services, except as set forth in an 
+	  applicable agreement between you and Oracle.</p>
+</div>
+</div>
+
+<div class="footer">
+<hr />
+<div align="center" width="34%">
+<font size="-2">
+Copyright&nbsp;&copy;&nbsp;2006, 2026,&nbsp;Oracle and/or its affiliates.
+</font>
+</div>
+</div><!-- class="footer" -->
+</body>
+</html>
